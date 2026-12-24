@@ -3,6 +3,7 @@
 Code, processed measurements, model results, and supplementary analysis files accompanying the study:
 
 [1] Li W, Qian J*, Ouyang L, Chen Q, Wang Z, Lei Z, Li J, Qiu Z, Liu H, Zheng Y. UAV-based Effective LAI inversion and cross-scale mapping in mature trellised kiwifruit orchards using canopy geometry and texture. Computers and Electronics in Agriculture, 2027, 259 (Part A): 112826. https://doi.org/10.1016/j.compag.2026.112826
+
 [2] Li W, Liu H*, Ouyang L, Chen Q, Lv T, Li J, Lin X, Yao C, Zheng Y, Qian J*. Dynamic ROI-constrained UAV multispectral estimation of single-plant LAI in trellis-trained kiwifruit. Computers and Electronics in Agriculture, 2027, 256: 112437. https://doi.org/10.1016/j.compag.2026.112437
 
 ## Study overview
